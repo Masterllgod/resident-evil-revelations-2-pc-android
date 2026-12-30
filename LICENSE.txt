@@ -1,0 +1,41 @@
+LICENÇA SHADOW, CÓDIGO FECHADO
+Versão 1.0, 30 de dezembro de 2026
+
+Copyright (c) 2026 SHADOWll. Todos os direitos reservados.
+
+Projeto: Resident Evil Revelations 2 no Android
+
+1. O que esta licença cobre
+   O que é do Shadow neste projeto: a ferramenta que converte o programa de x86
+   para ARM64, o trabalho do Shadow no shadowRender, que leva os gráficos para
+   Vulkan no Android, o launcher, os controles na tela, os textos e o nome Shadow.
+
+2. Código fechado
+   O código fonte não é publicado. Esta licença não dá direito de ver, copiar,
+   modificar ou reaproveitar o código.
+
+3. O que você pode fazer
+   - Baixar, instalar e usar o app de graça, para uso pessoal.
+
+4. O que você não pode fazer
+   - Vender o app, cobrar pelo download ou colocar anúncios nele.
+   - Modificar, reassinar ou distribuir uma versão alterada.
+   - Desmontar o app ou fazer engenharia reversa, salvo onde a lei permitir.
+   - Apresentar o projeto como seu ou usar o nome Shadow sem autorização.
+
+5. O jogo original
+   Este GitHub não contém nada do jogo original: nenhum código, nenhum arquivo
+   e nenhum link para baixar o jogo. Nenhum código-fonte do jogo foi usado: o
+   app converte o programa de PC de x86 para ARM64. Cada pessoa precisa ter a
+   sua própria cópia de PC do jogo. O jogo, os personagens e as marcas
+   pertencem aos seus donos.
+
+6. Componentes de terceiros
+   O app, inclusive o shadowRender, usa alguns componentes de outros autores.
+   Esta licença não vale para eles: cada um continua com a sua.
+
+7. Sem garantia
+   O app é oferecido como está, sem garantia de nenhum tipo. O Shadow não
+   responde por danos causados pelo uso.
+
+Quem não concorda com esta licença não deve usar o app.
